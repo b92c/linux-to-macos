@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 330" width="820" height="330" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="820" height="330" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Titles -->
+  <text x="205" y="32" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0F3D5E">Linux: Partições Fixas (ext4 / XFS)</text>
+  <text x="615" y="32" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0F3D5E">macOS: Container APFS (Espaço Compartilhado)</text>
+
+  <line x1="410" y1="18" x2="410" y2="312" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="5,5"/>
+
+  <!-- Linux Side -->
+  <rect x="35" y="52" width="340" height="245" rx="6" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+  <text x="205" y="74" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">Disco Físico (/dev/nvme0n1)</text>
+
+  <rect x="55" y="90" width="300" height="52" rx="5" fill="#E0F2FE" stroke="#0B6E99" stroke-width="1.5"/>
+  <text x="205" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#0F3D5E">/boot/efi (FAT32 · 512 MB)</text>
+  <text x="205" y="129" text-anchor="middle" font-size="10.5" fill="#334155">Tamanho fixo isolado</text>
+
+  <rect x="55" y="154" width="300" height="60" rx="5" fill="#F1F5F9" stroke="#64748B" stroke-width="1.5"/>
+  <text x="205" y="178" text-anchor="middle" font-size="12" font-weight="700" fill="#1E293B">/ (ext4 · 80 GB fixos)</text>
+  <text x="205" y="196" text-anchor="middle" font-size="10.5" fill="#475569">Espaço livre não é compartilhado com /home</text>
+
+  <rect x="55" y="226" width="300" height="56" rx="5" fill="#F1F5F9" stroke="#64748B" stroke-width="1.5"/>
+  <text x="205" y="250" text-anchor="middle" font-size="12" font-weight="700" fill="#1E293B">/home (ext4 · 400 GB fixos)</text>
+  <text x="205" y="268" text-anchor="middle" font-size="10.5" fill="#475569">Redimensionar exige unmount/LVM</text>
+
+  <!-- macOS Side -->
+  <rect x="445" y="52" width="340" height="245" rx="6" fill="#FFFFFF" stroke="#0F3D5E" stroke-width="1.8"/>
+  <text x="615" y="74" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F3D5E">APFS Container (disk3 · Pool Dinâmico)</text>
+
+  <rect x="465" y="90" width="300" height="56" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="615" y="113" text-anchor="middle" font-size="12" font-weight="700" fill="#78350F">Macintosh HD (SSV · Read-Only)</text>
+  <text x="615" y="131" text-anchor="middle" font-size="10.5" fill="#92400E">Sistema assinado criptograficamente (SIP)</text>
+
+  <rect x="465" y="158" width="300" height="60" rx="5" fill="#E0F2FE" stroke="#0B6E99" stroke-width="1.5"/>
+  <text x="615" y="182" text-anchor="middle" font-size="12" font-weight="700" fill="#0F3D5E">Data (/System/Volumes/Data)</text>
+  <text x="615" y="200" text-anchor="middle" font-size="10.5" fill="#334155">Firmlinks transparentes: /Users, /Applications, /opt</text>
+
+  <rect x="465" y="230" width="300" height="54" rx="5" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <text x="615" y="252" text-anchor="middle" font-size="12" font-weight="700" fill="#064E3B">Developer (APFSX · Case-Sensitive)</text>
+  <text x="615" y="270" text-anchor="middle" font-size="10.5" fill="#065F46">Montado em ~/Developer · sem reparticionar</text>
+</svg>

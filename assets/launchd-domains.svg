@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 320" width="820" height="320" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="820" height="320" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Titles -->
+  <text x="205" y="32" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0F3D5E">Linux: systemd (PID 1)</text>
+  <text x="615" y="32" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0F3D5E">macOS: launchd (PID 1)</text>
+
+  <line x1="410" y1="18" x2="410" y2="302" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="5,5"/>
+
+  <!-- systemd -->
+  <rect x="45" y="52" width="320" height="50" rx="6" fill="#0F3D5E"/>
+  <text x="205" y="75" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">systemd (PID 1)</text>
+  <text x="205" y="92" text-anchor="middle" font-size="10.5" fill="#E2E8F0">Controla unidades system e user</text>
+
+  <rect x="45" y="122" width="320" height="72" rx="6" fill="#E0F2FE" stroke="#0B6E99" stroke-width="1.5"/>
+  <text x="205" y="146" text-anchor="middle" font-size="12" font-weight="700" fill="#0F3D5E">Escopo System (root)</text>
+  <text x="205" y="164" text-anchor="middle" font-size="10.5" fill="#334155">/etc/systemd/system/*.service</text>
+  <text x="205" y="180" text-anchor="middle" font-size="10.5" fill="#334155">systemctl start | enable | status</text>
+
+  <rect x="45" y="212" width="320" height="72" rx="6" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <text x="205" y="236" text-anchor="middle" font-size="12" font-weight="700" fill="#064E3B">Escopo User (systemd --user)</text>
+  <text x="205" y="254" text-anchor="middle" font-size="10.5" fill="#065F46">~/.config/systemd/user/*.service</text>
+  <text x="205" y="270" text-anchor="middle" font-size="10.5" fill="#065F46">systemctl --user start | status</text>
+
+  <!-- launchd -->
+  <rect x="455" y="52" width="320" height="50" rx="6" fill="#0F3D5E"/>
+  <text x="615" y="75" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">launchd (PID 1)</text>
+  <text x="615" y="92" text-anchor="middle" font-size="10.5" fill="#E2E8F0">Domínios: system, gui/&lt;uid&gt;, user/&lt;uid&gt;</text>
+
+  <rect x="455" y="114" width="320" height="52" rx="6" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="615" y="135" text-anchor="middle" font-size="11.5" font-weight="700" fill="#78350F">Apple / SIP (Protegido)</text>
+  <text x="615" y="152" text-anchor="middle" font-size="10" fill="#92400E">/System/Library/Launch{Daemons,Agents}</text>
+
+  <rect x="455" y="176" width="320" height="54" rx="6" fill="#E0F2FE" stroke="#0B6E99" stroke-width="1.5"/>
+  <text x="615" y="198" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F3D5E">Domínio system (root, sem GUI)</text>
+  <text x="615" y="216" text-anchor="middle" font-size="10" fill="#334155">/Library/LaunchDaemons/*.plist (root:wheel, 644)</text>
+
+  <rect x="455" y="240" width="320" height="54" rx="6" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <text x="615" y="262" text-anchor="middle" font-size="11.5" font-weight="700" fill="#064E3B">Domínio gui/&lt;uid&gt; (Sessão do usuário)</text>
+  <text x="615" y="280" text-anchor="middle" font-size="10" fill="#065F46">~/Library/LaunchAgents e /Library/LaunchAgents</text>
+</svg>

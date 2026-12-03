@@ -1,0 +1,46 @@
+name: Build & Verify PDF
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Typst
+        uses: typst-community/setup-typst@v4
+        with:
+          typst-version: "0.15.x"
+
+      - name: Install Nix for .nix snippet validation
+        uses: DeterminateSystems/nix-installer-action@v14
+
+      - name: Install linters and PDF tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y shellcheck shfmt poppler-utils libxml2-utils fonts-inter fonts-jetbrains-mono
+
+      - name: Run full check (lint + compile + PDF verification)
+        run: make check
+
+      - name: Upload PDF artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: linux-para-macos-pdf
+          path: dist/linux-para-macos.pdf
+
+      - name: Attach PDF to GitHub Release on tag
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/linux-para-macos.pdf

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 330" width="820" height="330" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="820" height="330" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Titles -->
+  <text x="205" y="32" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0F3D5E">Arquitetura Tradicional (Memória Discreta)</text>
+  <text x="615" y="32" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0F3D5E">Apple Silicon (Memória Unificada - UMA)</text>
+
+  <line x1="410" y1="18" x2="410" y2="312" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="5,5"/>
+
+  <!-- Traditional Side -->
+  <rect x="45" y="54" width="145" height="58" rx="6" fill="#E0F2FE" stroke="#0B6E99" stroke-width="1.5"/>
+  <text x="117" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="#0F3D5E">CPU (x86_64)</text>
+  <text x="117" y="97" text-anchor="middle" font-size="10" fill="#334155">Caches L1/L2/L3</text>
+
+  <rect x="220" y="54" width="145" height="58" rx="6" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="292" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="#78350F">GPU Discreta</text>
+  <text x="292" y="97" text-anchor="middle" font-size="10" fill="#92400E">Núcleos gráficos</text>
+
+  <rect x="45" y="148" width="145" height="68" rx="6" fill="#F1F5F9" stroke="#64748B" stroke-width="1.5"/>
+  <text x="117" y="177" text-anchor="middle" font-size="12" font-weight="700" fill="#1E293B">RAM do Sistema</text>
+  <text x="117" y="195" text-anchor="middle" font-size="10" fill="#475569">DDR4 / DDR5</text>
+
+  <rect x="220" y="148" width="145" height="68" rx="6" fill="#F1F5F9" stroke="#64748B" stroke-width="1.5"/>
+  <text x="292" y="177" text-anchor="middle" font-size="12" font-weight="700" fill="#1E293B">VRAM Dedicada</text>
+  <text x="292" y="195" text-anchor="middle" font-size="10" fill="#475569">GDDR6 / HBM</text>
+
+  <!-- PCIe bottleneck -->
+  <line x1="117" y1="112" x2="117" y2="148" stroke="#0F3D5E" stroke-width="2"/>
+  <line x1="292" y1="112" x2="292" y2="148" stroke="#B45309" stroke-width="2"/>
+  <line x1="190" y1="182" x2="220" y2="182" stroke="#B91C1C" stroke-width="2.5"/>
+
+  <rect x="45" y="236" width="320" height="58" rx="6" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.2"/>
+  <text x="205" y="260" text-anchor="middle" font-size="11" font-weight="700" fill="#7F1D1D">Cópia explícita via barramento PCIe</text>
+  <text x="205" y="278" text-anchor="middle" font-size="10" fill="#991B1B">Dados duplicados entre RAM e VRAM; OOM Killer no Linux</text>
+
+  <!-- UMA Side -->
+  <rect x="450" y="54" width="102" height="58" rx="6" fill="#E0F2FE" stroke="#0B6E99" stroke-width="1.5"/>
+  <text x="501" y="79" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F3D5E">CPU</text>
+  <text x="501" y="96" text-anchor="middle" font-size="9.5" fill="#334155">P-cores + E-cores</text>
+
+  <rect x="564" y="54" width="102" height="58" rx="6" fill="#E0F2FE" stroke="#0B6E99" stroke-width="1.5"/>
+  <text x="615" y="79" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F3D5E">GPU</text>
+  <text x="615" y="96" text-anchor="middle" font-size="9.5" fill="#334155">Metal / Compute</text>
+
+  <rect x="678" y="54" width="102" height="58" rx="6" fill="#E0F2FE" stroke="#0B6E99" stroke-width="1.5"/>
+  <text x="729" y="79" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F3D5E">ANE</text>
+  <text x="729" y="96" text-anchor="middle" font-size="9.5" fill="#334155">Neural Engine</text>
+
+  <line x1="501" y1="112" x2="501" y2="146" stroke="#0F3D5E" stroke-width="2.5"/>
+  <line x1="615" y1="112" x2="615" y2="146" stroke="#0F3D5E" stroke-width="2.5"/>
+  <line x1="729" y1="112" x2="729" y2="146" stroke="#0F3D5E" stroke-width="2.5"/>
+
+  <rect x="450" y="146" width="330" height="70" rx="6" fill="#0F3D5E"/>
+  <text x="615" y="174" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">Pool Único de Memória Unificada</text>
+  <text x="615" y="194" text-anchor="middle" font-size="10.5" fill="#E2E8F0">Acesso zero-copy de alta largura de banda (LPDDR5)</text>
+
+  <rect x="450" y="236" width="330" height="58" rx="6" fill="#ECFDF5" stroke="#047857" stroke-width="1.2"/>
+  <text x="615" y="259" text-anchor="middle" font-size="11" font-weight="700" fill="#064E3B">Memory Pressure: Verde → Amarelo → Vermelho</text>
+  <text x="615" y="277" text-anchor="middle" font-size="10" fill="#065F46">Compressed Memory + Swap dinâmico em SSD NVMe</text>
+</svg>

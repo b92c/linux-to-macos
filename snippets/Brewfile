@@ -1,0 +1,41 @@
+# Brewfile declarativo para migracao Linux -> macOS (Apple Silicon)
+# Uso: brew bundle install --file=snippets/Brewfile
+
+# --- 1. CLI Essencial & Produtividade ---
+brew "git"
+brew "gh"
+brew "ripgrep"
+brew "fd"
+brew "fzf"
+brew "jq"
+brew "yq"
+brew "tmux"
+brew "htop"
+brew "btop"
+brew "watch"
+brew "tree"
+
+# --- 2. Gerenciadores de Runtimes e App Store ---
+brew "mise"
+brew "uv"
+brew "mas"
+
+# --- 3. Ferramentas GNU Opcionais ---
+# Instaladas com prefixo 'g' (ex: gsed, gtar) ou em .../libexec/gnubin
+# Descomente apenas se scripts legados exigirem semantica GNU estrita.
+# brew "coreutils"
+# brew "gnu-sed"
+# brew "gnu-tar"
+# brew "findutils"
+# brew "grep"
+
+# --- 4. Aplicacoes GUI (Casks) ---
+cask "ghostty"
+cask "orbstack"
+cask "nikitabobko/tap/aerospace"
+# cask "visual-studio-code"
+# cask "karabiner-elements"
+
+# --- 5. Mac App Store (via mas-cli) ---
+# Exige sessao autenticada na App Store GUI antes da execucao
+# mas "Xcode", id: 497799835

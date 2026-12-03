@@ -1,0 +1,4 @@
+dist/
+*.pdf
+.DS_Store
+.typst-cache/

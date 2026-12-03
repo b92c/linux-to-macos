@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 330" width="820" height="330" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="820" height="330" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Titles -->
+  <text x="205" y="32" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0F3D5E">Linux: Containers Nativos</text>
+  <text x="615" y="32" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0F3D5E">macOS: Containers via Micro-VM Linux</text>
+
+  <line x1="410" y1="18" x2="410" y2="312" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="5,5"/>
+
+  <!-- Linux Side -->
+  <rect x="45" y="56" width="320" height="68" rx="6" fill="#E0F2FE" stroke="#0B6E99" stroke-width="1.5"/>
+  <text x="205" y="84" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F3D5E">Containers (dockerd / containerd)</text>
+  <text x="205" y="104" text-anchor="middle" font-size="10.5" fill="#334155">Processos isolados diretamente no host</text>
+
+  <rect x="45" y="144" width="320" height="62" rx="6" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <text x="205" y="170" text-anchor="middle" font-size="12" font-weight="700" fill="#064E3B">Bind Mounts Diretos (VFS / OverlayFS)</text>
+  <text x="205" y="188" text-anchor="middle" font-size="10.5" fill="#065F46">Latência nativa de disco sem camada intermediária</text>
+
+  <rect x="45" y="226" width="320" height="66" rx="6" fill="#0F3D5E"/>
+  <text x="205" y="254" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">Kernel Linux (namespaces + cgroups)</text>
+  <text x="205" y="274" text-anchor="middle" font-size="10.5" fill="#E2E8F0">Mesmo kernel do host e dos containers</text>
+
+  <!-- macOS Side -->
+  <rect x="450" y="52" width="330" height="114" rx="6" fill="#FFFFFF" stroke="#0B6E99" stroke-width="1.8"/>
+  <text x="615" y="72" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F3D5E">Micro-VM Linux (arm64)</text>
+
+  <rect x="466" y="82" width="144" height="40" rx="4" fill="#E0F2FE" stroke="#0B6E99" stroke-width="1.2"/>
+  <text x="538" y="100" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F3D5E">Containers arm64</text>
+  <text x="538" y="114" text-anchor="middle" font-size="9.5" fill="#334155">Execução nativa</text>
+
+  <rect x="620" y="82" width="144" height="40" rx="4" fill="#FEF3C7" stroke="#B45309" stroke-width="1.2"/>
+  <text x="692" y="100" text-anchor="middle" font-size="10.5" font-weight="700" fill="#78350F">linux/amd64</text>
+  <text x="692" y="114" text-anchor="middle" font-size="9.5" fill="#92400E">Rosetta 2 (binfmt_misc)</text>
+
+  <text x="615" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">Kernel Linux Guest (OrbStack / Colima / Docker / Podman)</text>
+
+  <rect x="450" y="178" width="330" height="48" rx="6" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <text x="615" y="199" text-anchor="middle" font-size="11.5" font-weight="700" fill="#064E3B">VirtioFS + Virtualization.framework (vz)</text>
+  <text x="615" y="215" text-anchor="middle" font-size="10" fill="#065F46">Compartilhamento de volumes APFS ↔ Linux VM</text>
+
+  <rect x="450" y="238" width="330" height="54" rx="6" fill="#0F3D5E"/>
+  <text x="615" y="261" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">macOS Host (Kernel XNU + Apple Silicon)</text>
+  <text x="615" y="279" text-anchor="middle" font-size="10.5" fill="#E2E8F0">Hypervisor.framework (aceleração de hardware ARM64)</text>
+</svg>
